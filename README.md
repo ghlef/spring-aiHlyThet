@@ -1,4 +1,4 @@
-# Spring AI [![build status](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml/badge.svg)](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml) [![Maven Central](https://img.shields.io/maven-central/v/org.springframework.ai/spring-ai-model?label=Maven%20Central&versionPrefix=2)](https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-model)
+# https://github.com/ghlef/.github/commit/e1d9ff24277f21efb55158bffc41f1a0f4f3e360Spring AI [![build status](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml/badge.svg)](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml) [![Maven Central](https://img.shields.io/maven-central/v/org.springframework.ai/spring-ai-model?label=Maven%20Central&versionPrefix=2)](https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-model)
 
 The Spring AI project provides a Spring-friendly API and abstractions for developing AI applications.
 
